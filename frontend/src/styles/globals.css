@@ -1,0 +1,13 @@
+/* Minimal global tweaks — let Element Plus's design system do the rest. */
+
+html, body, #app {
+  margin: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    'Noto Sans JP', sans-serif;
+}
+
+body {
+  background: var(--el-bg-color-page);
+  color: var(--el-text-color-primary);
+}
